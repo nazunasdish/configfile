@@ -34,10 +34,12 @@ shotcut
 spotify-launcher
 steam
 strawberry
+sxiv
 ttf-jetbrains-mono-nerd
 unity-hub
 unrar
 unzip
+vlc
 which
 wl-clipboard
 wofi
