@@ -30,6 +30,7 @@ polkit-gnome
 protontricks
 proton-vpn-gtk-app
 qbittorrent
+scrcpy
 shotcut
 spotify-launcher
 steam
