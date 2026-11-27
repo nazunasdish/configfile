@@ -7,6 +7,7 @@ clamav
 cliphist
 code
 decoder
+deepin-camera
 fabla
 fcitx5
 fcitx5-bamboo
