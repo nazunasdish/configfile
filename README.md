@@ -42,6 +42,7 @@ unity-hub
 unrar
 unzip
 vlc
+vlc-plugins-all
 which
 wl-clipboard
 wofi
