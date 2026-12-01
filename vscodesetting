@@ -10,7 +10,7 @@
         "titleBar.activeBackground":"#000000",
     },
     "background.fullscreen": {
-        "images": ["/home/naz/Downloads/butcher.jpg"],
+        "images": ["/home/naz/Pictures/butcher.jpg"],
         "opacity": 0.2,
         "size": "cover",
         "position": "center",
