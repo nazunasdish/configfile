@@ -24,11 +24,10 @@ client.unfocused #222222 #222222 #ffffff #222222 #222222
 client.focused_inactive #222222 #222222 #ffffff #222222 #222222
 client.urgent #b02522 #b02522 #ffffff #b02522 #b02522
 gaps inner 20
-
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output * bg /home/naz/Downloads/betsy.jpg fill
+output * bg /home/naz/Pictures/betsy.jpg fill
 #
 # Example configuration:
 #
@@ -38,9 +37,9 @@ output * bg /home/naz/Downloads/betsy.jpg fill
 
 ### Idle configuration
 exec swayidle -w \
-    timeout 300 'swaylock -f -i /home/naz/Downloads/betsy.jpg' \
+    timeout 300 'swaylock -f -i /home/naz/Pictures/betsy.jpg' \
     timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
-    before-sleep 'swaylock -f -i /home/naz/Downloads/betsy.jpg'
+    before-sleep 'swaylock -f -i /home/naz/Pictures/betsy.jpg'
 # This will lock your screen after 300 seconds of inactivity, then turn off
 # your displays after another 300 seconds, and turn your screens back on when
 # resumed. It will also lock your screen before your computer goes to sleep.
@@ -80,7 +79,7 @@ exec swayidle -w \
     bindsym $mod+e exec nemo
 
     #lock
-    bindsym $mod+l exec 'swaylock -f -i /home/naz/Downloads/betsy.jpg'
+    bindsym $mod+l exec 'swaylock -f -i /home/naz/Pictures/betsy.jpg'
 
     #clipboard
     bindsym $mod+v exec cliphist list | wofi --dmenu | cliphist decode | wl-copy
