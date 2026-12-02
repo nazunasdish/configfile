@@ -18,6 +18,7 @@ git
 gnome-themes-extra
 guitarix
 gvfs-mtp
+haskell-tidal
 kitty
 krita
 libreoffice
@@ -32,6 +33,7 @@ protontricks
 proton-vpn-gtk-app
 qbittorrent
 scrcpy
+sc3-plugins
 shotcut
 spotify-launcher
 steam
