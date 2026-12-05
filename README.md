@@ -27,6 +27,7 @@ man-db
 nemo
 nwg-look
 obs-studio
+okukar
 onboard
 polkit-gnome
 protontricks
