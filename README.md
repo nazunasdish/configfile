@@ -37,6 +37,7 @@ proton-vpn-gtk-app
 qbittorrent
 scrcpy
 sc3-plugins
+seahorse
 shotcut
 spotify-launcher
 steam
