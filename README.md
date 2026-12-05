@@ -40,6 +40,7 @@ shotcut
 spotify-launcher
 steam
 strawberry
+supertuxkart
 sxiv
 ttf-jetbrains-mono-nerd
 unity-hub
