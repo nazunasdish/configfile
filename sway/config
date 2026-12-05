@@ -11,8 +11,7 @@ set $mod Mod4
 # Your preferred terminal emulator
 set $term kitty
 # Your preferred application launcher
-set $menu wofi --show drun
-
+set $menu wofi --show drun --allow-images --prompt "App search" -i
 ###window
 default_border normal 6
 title_align center
