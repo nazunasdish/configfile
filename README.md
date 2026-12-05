@@ -22,6 +22,7 @@ haskell-tidal
 kitty
 krita
 libreoffice
+luanti
 lutris
 man-db
 nemo
