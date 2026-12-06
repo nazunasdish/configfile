@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=LightDM-Custom
+Comment=Custom LightDM Theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=LightDM-Custom
