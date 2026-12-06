@@ -23,7 +23,6 @@ haskell-tidal
 kitty
 krita
 libreoffice
-lightdm-gtk-greeter-settings
 luanti
 lutris
 man-db
