@@ -26,6 +26,7 @@ libreoffice
 luanti
 lutris
 man-db
+musescore
 nemo
 nwg-look
 obs-studio
