@@ -16,6 +16,7 @@ fcitx5-configtool
 firefox
 flatpak
 git
+gnome-text-editor
 gnome-themes-extra
 guitarix
 gvfs-mtp
