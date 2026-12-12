@@ -1,5 +1,6 @@
 :)
 0ad
+aegisub
 ardour
 audacity
 autotiling
